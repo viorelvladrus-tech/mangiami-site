@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="ro">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mangiami Pizzeria Baia Mare | Pizza cu livrare</title>
+  <meta name="description" content="Mangiami Pizzeria din Baia Mare. Descoperă meniul și comandă pizza telefonic. Piața Revoluției 3/33.">
+  <meta name="theme-color" content="#172019">
+  <style>
+    :root{--ink:#172019;--green:#247447;--red:#c83b32;--cream:#fff8ec;--gold:#f2bd50}
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--cream);color:#252820;line-height:1.55}
+    a{color:inherit} .wrap{width:min(1100px,92%);margin:auto}
+    header{background:var(--ink);color:white;padding:18px 0;position:sticky;top:0;z-index:5}
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    .brand{font-weight:900;letter-spacing:1px;font-size:1.45rem}.brand span{color:#69bd7d}.brand b{color:#f06b57}
+    nav{display:flex;gap:18px;flex-wrap:wrap;font-size:.95rem}nav a{text-decoration:none}
+    .hero{background:linear-gradient(120deg,rgba(13,28,19,.96),rgba(22,53,35,.90));color:white;padding:76px 0 70px;text-align:center}
+    .flag{height:5px;width:110px;margin:0 auto 22px;background:linear-gradient(90deg,#16834a 0 33%,#fff 33% 66%,#d83a32 66%)}
+    h1{font-size:clamp(2.4rem,7vw,5rem);line-height:1.04;margin:0 0 18px}
+    .hero p{font-size:1.15rem;max-width:650px;margin:0 auto 28px;color:#f5eee2}
+    .btn{display:inline-block;background:var(--red);color:white;text-decoration:none;padding:14px 23px;border-radius:999px;font-weight:800;margin:5px}
+    .btn.alt{background:var(--gold);color:#242016}
+    section{padding:58px 0}.section-title{text-align:center;font-size:2rem;margin:0 0 12px;color:var(--ink)}
+    .intro{text-align:center;max-width:700px;margin:0 auto 28px;color:#62645b}
+    .tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+    .tile{background:white;border:1px solid #eee3d2;border-radius:18px;padding:24px;box-shadow:0 8px 25px #33200c0b}
+    .tile h3{margin:0 0 8px;color:var(--green)} .tile p{margin:0;color:#62645b}
+    .menu{background:#f1e8d9}
+    .menu-note{background:white;border-left:5px solid var(--green);padding:18px;border-radius:10px;max-width:760px;margin:24px auto 0}.menu-table-wrap{max-width:760px;margin:18px auto 30px;background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 8px 25px #33200c0b}.menu-table{width:100%;border-collapse:collapse}.menu-table th,.menu-table td{padding:12px 16px;text-align:left;border-bottom:1px solid #eee3d2}.menu-table th{background:#247447;color:#fff}.menu-table tr:last-child td{border-bottom:0}.menu-table .price{font-weight:800;text-align:right;white-space:nowrap}
+    .gallery-note{border:2px dashed #cbbda8;border-radius:18px;padding:35px;text-align:center;background:#fffdf8;color:#69665d}
+    .contact{background:var(--ink);color:white}.contact .section-title{color:white}
+    .contact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+    .contact .tile{background:#243329;border-color:#3a5142;color:white}.contact .tile p{color:#e4e9e3}
+    footer{background:#101710;color:#cbd2c8;text-align:center;padding:22px;font-size:.9rem}
+    @media(max-width:600px){header{position:static}.nav{justify-content:center}nav{justify-content:center}.hero{padding:58px 0}}
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"PizzaRestaurant",
+    "name":"Mangiami Pizzeria",
+    "telephone":"+40774102383",
+    "address":{
+      "@type":"PostalAddress",
+      "streetAddress":"Piața Revoluției 3/33",
+      "addressLocality":"Baia Mare",
+      "addressCountry":"RO"
+    },
+    "servesCuisine":"Pizza"
+  }
+  </script>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <div class="brand"><span>MANGIA</span><b>MI</b> 🍕</div>
+    <nav aria-label="Navigare principală">
+      <a href="#despre">Despre</a><a href="#meniu">Meniu</a><a href="#galerie">Galerie</a><a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <div class="flag"></div>
+      <h1>Pizza cu drag,<br>Mangiami!</h1>
+      <p>Pofta de pizza bună? Sună-ne și comandă direct de la Mangiami Pizzeria din Baia Mare.</p>
+      <a class="btn" href="tel:+40774102383">☎ Comandă: 0774 102 383</a>
+      <a class="btn alt" href="https://www.google.com/maps/search/?api=1&query=Pia%C8%9Ba+Revolu%C8%9Biei+3%2F33%2C+Baia+Mare">Vezi locația</a>
+    </div>
+  </section>
+
+  <section id="despre">
+    <div class="wrap">
+      <h2 class="section-title">Bine ai venit la Mangiami!</h2>
+      <p class="intro">Pizzeria ta din Baia Mare. Descoperă sortimentele noastre, alege ce îți place și comandă telefonic.</p>
+      <div class="tiles">
+        <article class="tile"><h3>🍕 Pizza</h3><p>Sortimente pregătite la Mangiami. Lista completă și prețurile din locație vor fi adăugate după verificarea meniului actual.</p></article>
+        <article class="tile"><h3>❤️ Comandă directă</h3><p>Sună-ne la 0774 102 383 pentru informații și comenzi.</p></article>
+        <article class="tile"><h3>📍 Ne găsești în Baia Mare</h3><p>Piața Revoluției 3/33, Baia Mare.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="menu" id="meniu">
+    <div class="wrap">
+      <h2 class="section-title">Meniul Mangiami</h2>
+      <p class="intro">Pe site vor apărea prețurile din pizzerie, separate de tarifele afișate în aplicațiile de livrare.</p>
+      <h3 style="text-align:center;color:var(--green)">Pizza întreagă</h3>
+      <div class="menu-table-wrap"><table class="menu-table"><thead><tr><th>Sortiment</th><th>Preț</th></tr></thead><tbody><tr><td>Margherita</td><td class="price">30 lei</td></tr>
+<tr><td>Prosciutto e Funghi</td><td class="price">35 lei</td></tr>
+<tr><td>Prosciutto cu porumb</td><td class="price">35 lei</td></tr>
+<tr><td>Prosciutto</td><td class="price">33 lei</td></tr>
+<tr><td>Salami</td><td class="price">34 lei</td></tr>
+<tr><td>Salami e Gorgonzola</td><td class="price">37 lei</td></tr>
+<tr><td>Diavola</td><td class="price">36 lei</td></tr>
+<tr><td>Capriciosa</td><td class="price">38 lei</td></tr>
+<tr><td>Carbonara</td><td class="price">36 lei</td></tr>
+<tr><td>Mangiami</td><td class="price">40 lei</td></tr>
+<tr><td>Al Tonno</td><td class="price">37 lei</td></tr>
+<tr><td>Marinara</td><td class="price">30 lei</td></tr>
+<tr><td>Margherita 2.0</td><td class="price">35 lei</td></tr>
+<tr><td>Quattro Formaggi</td><td class="price">36 lei</td></tr>
+<tr><td>Quattro Formaggi 2.0</td><td class="price">38 lei</td></tr>
+<tr><td>Vegetariană</td><td class="price">32 lei</td></tr>
+<tr><td>Crudo</td><td class="price">40 lei</td></tr>
+<tr><td>Calzone</td><td class="price">38 lei</td></tr>
+<tr><td>Burgerita</td><td class="price">40 lei</td></tr></tbody></table></div>
+      <h3 style="text-align:center;color:var(--green)">Pizza la felie</h3>
+      <div class="menu-table-wrap"><table class="menu-table"><thead><tr><th>Sortiment</th><th>Preț</th></tr></thead><tbody><tr><td>Margherita</td><td class="price">10 lei</td></tr>
+<tr><td>Prosciutto e Funghi</td><td class="price">15 lei</td></tr>
+<tr><td>Diavola</td><td class="price">15 lei</td></tr>
+<tr><td>Salami e Gorgonzola</td><td class="price">15 lei</td></tr></tbody></table></div>
+      <div class="menu-note"><strong>Comandă direct la Mangiami</strong><br>Prețurile afișate sunt cele confirmate pentru comenzile directe și locație. Ingredientele fiecărui sortiment vor fi adăugate după verificarea rețetelor.</div>
+    </div>
+  </section>
+
+  <section id="galerie">
+    <div class="wrap">
+      <h2 class="section-title">Pizza noastră, în fotografii</h2>
+      <p class="intro">Vrem să vezi exact pizza pe care o pregătim la Mangiami.</p>
+      <div class="gallery-note">Aici vom adăuga fotografii reale, făcute la Mangiami. Nu folosim imagini generice sau pizza generată artificial.</div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <h2 class="section-title">Comandă de la Mangiami</h2>
+      <p class="intro" style="color:#e4e9e3">Sună-ne pentru comenzi și detalii.</p>
+      <div class="contact-grid">
+        <div class="tile"><h3>Telefon</h3><p><a href="tel:+40774102383">0774 102 383</a></p></div>
+        <div class="tile"><h3>Adresă</h3><p>Piața Revoluției 3/33<br>Baia Mare, România</p></div>
+        <div class="tile"><h3>Program</h3><p>Programul va fi confirmat înainte de publicare.</p></div>
+      </div>
+      <p style="text-align:center;margin-top:25px"><a class="btn" href="tel:+40774102383">Sună și comandă acum</a></p>
+    </div>
+  </section>
+</main>
+<footer>© Mangiami Pizzeria · Baia Mare</footer>
+</body>
+</html>
